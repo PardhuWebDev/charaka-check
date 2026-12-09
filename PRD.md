@@ -102,12 +102,13 @@ Canonical Samhita & API Masking Filter  →  removes classical references from p
 
 ## 7. Demo URL
 
-**Live prototype:** `https://charaka-check.streamlit.app` *(deploy via Streamlit Community Cloud or HuggingFace Spaces)*
+**Live prototype:** `https://charaka-check-ai-builder.streamlit.app`
 
 ---
 
 ## 8. Submission Details
 
+- **Submitted by:** Pardha Saradhi Chandramahanthi  
 - **Submitted to:** hey@aigarage.in  
-- **Subject line:** AI Builder Assignment - [Your Name]  
+- **Subject line:** AI Builder Assignment - Pardha Saradhi Chandramahanthi  
 - **Deadline:** 5 days from receipt of this document  

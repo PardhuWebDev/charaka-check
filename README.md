@@ -17,7 +17,8 @@ CharakaCheck is a domain-aware plagiarism detection tool specifically designed f
 - **Hosting:** HuggingFace Spaces or Streamlit Community Cloud (free)
 
 ## Live Demo
-Visit the live demo at: https://charaka-check-ai-builder.streamlit.app/
+Visit the live demo at: [https://charaka-check-ai-builder.streamlit.app](https://charaka-check-ai-builder.streamlit.app)
+
 ## How to Run Locally
 1. Install requirements: `pip install -r requirements.txt`
 2. Run: `streamlit run app.py`
